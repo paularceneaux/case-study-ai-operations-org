@@ -98,7 +98,7 @@ The honest headline: most consultancies *talk about* using AI. I built an AI com
 
 This is the same thinking I bring to client work: don't bolt a chatbot onto a business and hope — design an operations layer with clear ownership, clean handoffs, and a human in command of anything that matters. If your team is bottlenecked on one or two people doing everything, that's exactly the problem this approach is built to solve.
 
-**Snap2Flow** builds enterprise-grade automation and AI systems for small and mid-sized businesses. → [snap2flow.com](https://snap2flow.com) · [LinkedIn](https://www.linkedin.com/in/paularceneaux)
+**Snap2Flow** builds enterprise-grade automation and AI systems for small and mid-sized businesses. → [snap2flow.com](https://snap2flow.com) · [LinkedIn](https://www.linkedin.com/in/paularceneauxofficial/)
 
 ---
 
